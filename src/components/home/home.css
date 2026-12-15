@@ -14,7 +14,7 @@
 }
 
 .home__img {
-    background: url(/src/assets/HomeImage.webp);
+    background: url(/src/assets/image.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
