@@ -4,12 +4,12 @@ const Data = () => {
   return (
     <div className="home__data">
       <h1 className="home__subtitle">
-        
+        Hello, I'm
         <span className="verify-icon"></span>
       </h1>
       <h3 className="home__title">Sewmini Jayawardhana</h3>
       <p className="home__description">
-        I am an IT Undergraduate and aspiring Full-Stack Developer passionate about crafting clean, efficient, and user-centric digital solutions. With a strong foundation in frontend frameworks like React and robust backend technologies like Spring Boot, Node.js, and Express, I love building end-to-end web applications that transform complex ideas into intuitive, responsive, and highly functional software solutions.
+        I am an Information Technology student at the University of Moratuwa and an Intern Software Engineer passionate about building modern, responsive, and user-centric digital solutions. With experience in frontend and backend development, I enjoy transforming ideas into clean, efficient, and impactful applications using modern technologies.
       </p>
       
       <div className="home__cv-container">
