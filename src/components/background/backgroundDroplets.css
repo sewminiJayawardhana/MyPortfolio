@@ -1,0 +1,141 @@
+.bg-droplets {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-droplet {
+  position: absolute;
+  border-radius: 54% 46% 62% 38% / 44% 58% 42% 56%;
+  filter: blur(16px);
+  opacity: 0.55;
+  will-change: transform, border-radius;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.bg-droplet--violet {
+  background: radial-gradient(
+    circle at 32% 30%,
+    rgba(216, 180, 254, 0.55) 0%,
+    rgba(139, 92, 246, 0.34) 45%,
+    rgba(88, 28, 135, 0.08) 75%,
+    transparent 100%
+  );
+}
+
+.bg-droplet--purple {
+  background: radial-gradient(
+    circle at 35% 28%,
+    rgba(233, 213, 255, 0.48) 0%,
+    rgba(168, 85, 247, 0.32) 48%,
+    rgba(76, 29, 149, 0.08) 78%,
+    transparent 100%
+  );
+}
+
+.bg-droplet--indigo {
+  background: radial-gradient(
+    circle at 30% 35%,
+    rgba(199, 210, 254, 0.46) 0%,
+    rgba(99, 102, 241, 0.3) 48%,
+    rgba(49, 46, 129, 0.06) 78%,
+    transparent 100%
+  );
+}
+
+.bg-droplet--cyan {
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(186, 230, 253, 0.44) 0%,
+    rgba(56, 189, 248, 0.26) 45%,
+    rgba(139, 92, 246, 0.1) 75%,
+    transparent 100%
+  );
+}
+
+.bg-droplet--path-1 {
+  animation-name: droplet-drift-1;
+}
+
+.bg-droplet--path-2 {
+  animation-name: droplet-drift-2;
+}
+
+.bg-droplet--path-3 {
+  animation-name: droplet-drift-3;
+}
+
+.bg-droplet--path-4 {
+  animation-name: droplet-drift-4;
+}
+
+@keyframes droplet-drift-1 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    border-radius: 54% 46% 62% 38% / 44% 58% 42% 56%;
+  }
+  50% {
+    transform: translate3d(16vw, 14vh, 0) scale(1.15);
+    border-radius: 42% 58% 48% 52% / 56% 40% 60% 44%;
+  }
+  100% {
+    transform: translate3d(-10vw, 24vh, 0) scale(0.92);
+    border-radius: 60% 40% 52% 48% / 48% 62% 38% 52%;
+  }
+}
+
+@keyframes droplet-drift-2 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.96);
+    border-radius: 48% 52% 40% 60% / 55% 45% 58% 42%;
+  }
+  50% {
+    transform: translate3d(-18vw, 12vh, 0) scale(1.12);
+    border-radius: 62% 38% 54% 46% / 42% 56% 44% 58%;
+  }
+  100% {
+    transform: translate3d(-8vw, -18vh, 0) scale(1.04);
+    border-radius: 44% 56% 62% 38% / 50% 48% 52% 50%;
+  }
+}
+
+@keyframes droplet-drift-3 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1.04);
+    border-radius: 58% 42% 46% 54% / 46% 54% 58% 42%;
+  }
+  50% {
+    transform: translate3d(14vw, -15vh, 0) scale(0.9);
+    border-radius: 40% 60% 58% 42% / 60% 42% 46% 54%;
+  }
+  100% {
+    transform: translate3d(22vw, 10vh, 0) scale(1.1);
+    border-radius: 52% 48% 42% 58% / 44% 58% 52% 48%;
+  }
+}
+
+@keyframes droplet-drift-4 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    border-radius: 45% 55% 58% 42% / 52% 44% 56% 48%;
+  }
+  50% {
+    transform: translate3d(-14vw, -16vh, 0) scale(1.16);
+    border-radius: 58% 42% 44% 56% / 40% 60% 48% 52%;
+  }
+  100% {
+    transform: translate3d(12vw, -8vh, 0) scale(0.94);
+    border-radius: 50% 50% 60% 40% / 56% 46% 54% 44%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .bg-droplet {
+    filter: blur(14px);
+    opacity: 0.45;
+  }
+}

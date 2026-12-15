@@ -150,6 +150,11 @@ img {
 }
 
 /* layout */
+.main {
+    position: relative;
+    z-index: 1;
+}
+
 .container {
     max-width: 968px;
     margin-left: auto;

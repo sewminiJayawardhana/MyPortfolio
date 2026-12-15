@@ -10,11 +10,13 @@ import Qualification from './components/qualification/Qualification';
 import Contact from './components/contact/Contact';
 import Footer from './components/footer/Footer';
 import AnimCursor from './components/animCursor/AnimCursor';
+import BackgroundDroplets from './components/background/BackgroundDroplets';
 
 const App = () => {
 
     return (
         <>
+            <BackgroundDroplets/>
             <Header/>
             <main className='main'>
                 <AnimCursor/>
