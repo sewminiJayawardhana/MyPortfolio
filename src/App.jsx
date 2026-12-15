@@ -17,9 +17,10 @@ const App = () => {
     return (
         <>
             <BackgroundDroplets/>
+            <AnimCursor/>
             <Header/>
             <main className='main'>
-                <AnimCursor/>
+                
                 <Home/>
                 <Qualification/>
                 <Skills/>

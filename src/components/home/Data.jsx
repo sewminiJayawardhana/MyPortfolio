@@ -14,7 +14,7 @@ const Data = () => {
       
       <div className="home__cv-container">
         <a href="/Sewmini_Jayawardhana_CV.pdf" download className="button button--flex">
-          Download CV <i className="uil uil-download-alt button__icon"></i>
+          Download Resume <i className="uil uil-download-alt button__icon"></i>
         </a>
       </div>
     </div>
