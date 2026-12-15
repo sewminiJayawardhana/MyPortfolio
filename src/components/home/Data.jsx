@@ -4,10 +4,10 @@ const Data = () => {
   return (
     <div className="home__data">
       <h1 className="home__subtitle">
-        Sewmini Jayawardhana
+        
         <span className="verify-icon"></span>
       </h1>
-      <h3 className="home__title">IT Undergraduate</h3>
+      <h3 className="home__title">Sewmini Jayawardhana</h3>
       <p className="home__description">
         I am an IT Undergraduate and aspiring Full-Stack Developer passionate about crafting clean, efficient, and user-centric digital solutions. With a strong foundation in frontend frameworks like React and robust backend technologies like Spring Boot, Node.js, and Express, I love building end-to-end web applications that transform complex ideas into intuitive, responsive, and highly functional software solutions.
       </p>
